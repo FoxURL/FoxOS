@@ -1,6 +1,6 @@
 FoxOS.
-27.0
-FoxOS 27.0
+27.1
+FoxOS 27.1
 ===
 words.dataset
 a
